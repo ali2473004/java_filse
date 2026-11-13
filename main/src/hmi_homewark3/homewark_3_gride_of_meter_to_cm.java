@@ -173,15 +173,10 @@ public class homewark_3_gride_of_meter_to_cm extends JFrame {
         }
 
     }
+    
+    
 
 
-    public static void main(String[] A) {
-
-        homewark_3_gride_of_meter_to_cm fenetre_2 =
-                new homewark_3_gride_of_meter_to_cm();
-
-        fenetre_2.setVisible(true);
+        
 
     }
-
-}
