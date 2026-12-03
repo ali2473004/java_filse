@@ -79,7 +79,7 @@ public class BookWindow extends JFrame {
 
         String url = "jdbc:mysql://localhost:3306/Books";
         String user = "root";
-        String password = "1234";
+        String password = "l code ta3ek amou7med ";
 
         Connection connection = null;
 
