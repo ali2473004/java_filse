@@ -12,9 +12,14 @@ public class main {
 	                new home_wark_4_fenetre();
 	        home_wark_4_fenetre.setVisible(false);
 	        home_wark_4_2   home_wark_4_2  = new  home_wark_4_2  ();
-	        home_wark_4_2.setVisible(true);
-	        
-
+	        home_wark_4_2.setVisible(false);	        
+            home_wark_5  home_wark_5= new home_wark_5();
+            home_wark_5.setVisible(true);
+            home_war_5_2  home_war_5_2= new home_war_5_2();
+            home_war_5_2.setVisible(false);
+            frame frame =new frame ();
+            frame.setVisible(false);
+            
 	}
 
 }
